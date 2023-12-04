@@ -1,6 +1,6 @@
 ## Hannes
 
-Hannes on meie meeskonna repositooriumi haldur. Ta loob ja haldab repositooriumi, tagades, et kõik meie kood ja dokumendid oleksid korralikult organiseeritud ja hõlpsasti kättesaadavad. Lisaks repositooriumi haldamisele viib Hannes läbi ka intervjuusid, et saada parem ülevaade meie kasutajate vajadustest ja ootustest. Ta on ka meie meeskonna "täiendaja", tehes vajalikke muudatusi ja täiendusi kogu meie töös.
+Hannes on meie meeskonna repositooriumi haldur. Ta loob ja haldab repositooriumi, tagades, et kõik meie kood ja dokumendid oleksid korralikult organiseeritud ja hõlpsasti kättesaadavad. Lisaks repositooriumi haldamisele tegeleb Hannes intervjuude rubriigi täitmise ja põnevate vestluste leidmisega. Ta on ka meie meeskonna "täiendaja", tehes vajalikke muudatusi ja täiendusi kogu meie töös.
 
 ## Kevin
 
