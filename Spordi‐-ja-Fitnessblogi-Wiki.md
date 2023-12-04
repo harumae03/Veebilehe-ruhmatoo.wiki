@@ -1,4 +1,4 @@
-Tere tulemast meie Spordi- ja Fitnessblogi Wikisse! See on koht, kus jagame teavet meie projekti kohta ja hoiame teid kursis meie edusammudega.
+Tere tulemast meie retro-stiilis Spordi- ja Fitnessblogi Wikisse! See on koht, kus jagame teavet meie projekti kohta ja hoiame teid kursis meie edusammudega. 
 
 Meie projekt on pühendatud spordi- ja fitnessblogi loomisele. Meie eesmärk on luua veebileht, mis on pühendatud spordi- ja fitnessalase teabe, arvamuste, kogemuste ja inspiratsiooni jagamisele. Meie veebileht on mõeldud kõigile, kes on huvitatud tervislikust eluviisist, olgu nad siis algajad või kogenud sportlased.
 
